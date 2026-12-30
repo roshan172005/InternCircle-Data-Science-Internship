@@ -1,0 +1,16 @@
+=== READY-TO-PASTE INTERNCIRCLE SUBMISSION NOTES ===
+
+[PROJECT 01 - Exploratory Data Analysis (EDA) on Titanic]
+Completed Project 01: Exploratory Data Analysis (EDA) on the Titanic dataset using Pandas, NumPy, Matplotlib, and Seaborn. Performed full DataFrame inspection (head, tail, info, describe), audited and handled missing values (dropped deck, group-median imputation for age by pclass and sex, mode imputation for embarked), and checked/cleaned duplicate rows. Engineered family_size, is_alone, age_group, and fare_band features, then conducted grouping, aggregation, and pivot-table analysis with supporting charts.
+
+[PROJECT 02 - Data Visualization with Matplotlib & Seaborn]
+Completed Project 02: Data Visualization with Matplotlib & Seaborn using the real Tips dataset. Built publication-formatted histograms with KDE overlays, grouped bar charts with data labels, multi-variable scatter plots with regression lines, box plots for spread and outlier detection, and a masked correlation heatmap using custom color palettes.
+
+[PROJECT 03 - Customer Churn / Sales Trend Analysis]
+Completed Project 03: End-to-End E-Commerce Sales Trend & Customer Segment Analysis on 2,500 orders across 2024-2025. Performed date extraction and financial feature engineering, built monthly trend tables with MoM growth and 3-month rolling averages, created a Category x Region revenue pivot table, ran RFM churn-risk segmentation (>90 days inactive), and summarized findings in a One-Page Business Brief (Context, Key Findings, Recommendations, Next Steps).
+
+[PROJECT 04 - First Machine Learning Classifier]
+Completed Project 04: First Machine Learning Classifier & Regression Pipeline using Scikit-Learn. Built a stratified 80/20 train/test split and trained a pruned Decision Tree Classifier on the Titanic dataset evaluated via Accuracy, Classification Report, Confusion Matrix, and Feature Importances, exporting the model with joblib. Also trained a Linear Regression model on the Diabetes dataset evaluated with MSE, RMSE, MAE, and R-squared.
+
+[PROJECT 05 - Streamlit / Gradio Interactive ML Web App]
+Completed Project 05: Deployed the trained Titanic Decision Tree model (titanic_model.joblib) into an interactive Streamlit web application (app.py) featuring passenger input sliders, selectboxes, real-time survival prediction, probability metric display, and progress indicator. Deployed live on Streamlit Community Cloud.
